@@ -1,0 +1,78 @@
+{
+  "source": "Original experiment: opinionqa_ssr_plots/ssr_diagnostics.csv",
+  "source_sha256": "75759429145fd4b34eeb11b9a96715e35911c31ef17f66ea1e0441b933721f89",
+  "scope": "Saved evaluation-labeled rows; excludes calibration rows. Not a new held-out experiment. No filtering on improvement.",
+  "count": 11,
+  "before": 0.2870796787303796,
+  "after": 0.12657632288299306,
+  "improved": 9,
+  "worsened": 2,
+  "rows": [
+    {
+      "question": "GROWUPGUN4_W26",
+      "before": 0.3253887592313114,
+      "after": 0.0036914064940374094,
+      "delta": 0.32169735273727396
+    },
+    {
+      "question": "GUNFRIEND_W26",
+      "before": 0.28896823184013365,
+      "after": 0.01901637923080572,
+      "delta": 0.2699518526093279
+    },
+    {
+      "question": "GUNRESPNOKIDSC_W26",
+      "before": 0.4936550816959536,
+      "after": 0.23349143040347398,
+      "delta": 0.26016365129247965
+    },
+    {
+      "question": "GUNRESPKIDSE_W26",
+      "before": 0.3567666635126531,
+      "after": 0.12949581961136786,
+      "delta": 0.22727084390128527
+    },
+    {
+      "question": "GUNRESPNOKIDSE_W26",
+      "before": 0.3633494419680273,
+      "after": 0.15279155562576463,
+      "delta": 0.2105578863422627
+    },
+    {
+      "question": "GUNRESPNOKIDSA_W26",
+      "before": 0.3386319044431877,
+      "after": 0.13908349892625907,
+      "delta": 0.19954840551692862
+    },
+    {
+      "question": "GUNCONTRIBE_W26",
+      "before": 0.2622891183133077,
+      "after": 0.06570660653343449,
+      "delta": 0.1965825117798732
+    },
+    {
+      "question": "GUNCONTRIBA_W26",
+      "before": 0.26694542737199045,
+      "after": 0.07367010178463078,
+      "delta": 0.19327532558735966
+    },
+    {
+      "question": "GUNRESPNOKIDSB_W26",
+      "before": 0.2975266536976528,
+      "after": 0.11407844929397645,
+      "delta": 0.18344820440367635
+    },
+    {
+      "question": "REASONGUND_W26",
+      "before": 0.1095369308206431,
+      "after": 0.13330547370561555,
+      "delta": -0.023768542884972446
+    },
+    {
+      "question": "GROWUPVIOL_W26",
+      "before": 0.054818253139314654,
+      "after": 0.32800883010355786,
+      "delta": -0.2731905769642432
+    }
+  ]
+}

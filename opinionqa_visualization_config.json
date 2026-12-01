@@ -1,0 +1,10 @@
+{
+  "survey_csv": "data/opinionqa/processed/opinionqa.csv",
+  "run_dir": "runs/example_run",
+  "limit": 0,
+  "include_overall_only": false,
+  "anchor_temperature": 1.0,
+  "embed_model_name": "sentence-transformers/all-mpnet-base-v2",
+  "calibration_fraction": 0.2,
+  "calibration_seed": 42
+}
